@@ -1,0 +1,220 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #F3EDE4;
+  font-family: "Poppins", sans-serif;
+  color: #2B2622;
+}
+
+.catalogo {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+.catalogo__eyebrow {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #C1613D;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.catalogo__title {
+  font-family: "Fraunces", serif;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 600;
+  margin: 0 0 0.75rem;
+  color: #2B2622;
+}
+.catalogo__subtitle {
+  max-width: 46ch;
+  color: rgba(43, 38, 34, 0.7);
+  margin: 0 0 3rem;
+  line-height: 1.6;
+}
+
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+@media (max-width: 900px) {
+  .grid-productos {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+@media (max-width: 600px) {
+  .grid-productos {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+.card--product {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-color: #FFFFFF;
+  border: 1px solid rgba(43, 38, 34, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(43, 38, 34, 0.06), 0 8px 20px rgba(43, 38, 34, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card--product:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 10px rgba(43, 38, 34, 0.1), 0 16px 32px rgba(43, 38, 34, 0.14);
+}
+.card--product:hover .card__stamp {
+  transform: rotate(0deg) scale(1.05);
+}
+.card__media {
+  position: relative;
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  background-color: #F3EDE4;
+}
+.card__img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+.card--product:hover .card__img {
+  transform: scale(1.06);
+}
+.card__stamp {
+  position: absolute;
+  top: 0.9rem;
+  right: 0.9rem;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.92);
+  color: #8A4A32;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Fraunces", serif;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-align: center;
+  line-height: 1.1;
+  transform: rotate(-8deg);
+  transition: transform 0.3s ease;
+  box-shadow: 0 2px 6px rgba(43, 38, 34, 0.15);
+}
+.card__body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+.card__title {
+  font-family: "Fraunces", serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0 0 0.4rem;
+  color: #2B2622;
+}
+.card__text {
+  color: rgba(43, 38, 34, 0.65);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin: 0 0 1.25rem;
+}
+.card__footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.card__price {
+  font-weight: 600;
+  color: #8A4A32;
+  font-size: 1rem;
+}
+.card__btn {
+  background-color: #2B2622;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6em 1.1em;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.card__btn:hover, .card__btn:focus-visible {
+  background-color: #C1613D;
+}
+.card__btn:focus-visible {
+  outline: 2px solid #8A9A7E;
+  outline-offset: 2px;
+}
+.card--product.card--destacado {
+  border-color: #C1613D;
+}
+
+.modal-producto .modal-content {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.modal-producto .modal-header {
+  background-color: #F3EDE4;
+  border-bottom: 1px solid rgba(43, 38, 34, 0.08);
+}
+.modal-producto .modal-title {
+  font-family: "Fraunces", serif;
+  font-weight: 600;
+  color: #2B2622;
+}
+.modal-producto .modal-body {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: rgba(43, 38, 34, 0.75);
+}
+.modal-producto__precio {
+  font-weight: 600;
+  color: #8A4A32;
+  font-size: 1.1rem;
+  display: block;
+  margin-top: 0.75rem;
+}
+.modal-producto .btn-primary {
+  background-color: #C1613D;
+  border-color: #C1613D;
+}
+.modal-producto .btn-primary:hover {
+  background-color: #8A4A32;
+  border-color: #8A4A32;
+}
+.modal-producto .btn-secondary {
+  background-color: transparent;
+  border-color: rgba(43, 38, 34, 0.2);
+  color: #2B2622;
+}
+.modal-producto .btn-secondary:hover {
+  background-color: rgba(43, 38, 34, 0.06);
+  color: #2B2622;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card--product,
+  .card__img,
+  .card__stamp,
+  .card__btn {
+    transition: none !important;
+  }
+}/*# sourceMappingURL=style.css.map */

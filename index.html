@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terra — Línea de cerámica artesanal</title>
+ 
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+ 
+  <!-- Bootstrap (funcionalidad del modal) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+ 
+  <!-- Estilos propios (compilados desde Sass, metodología BEM) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+ 
+  <section class="catalogo">
+    <span class="catalogo__eyebrow">Nueva colección</span>
+    <h1 class="catalogo__title">Terra — cerámica hecha a mano</h1>
+    <p class="catalogo__subtitle">
+      Piezas de gres torneadas y esmaltadas una a una en nuestro taller,
+      pensadas para acompañar la mesa y el hogar todos los días.
+    </p>
+ 
+    <div class="grid-productos">
+ 
+      <!-- ============ Tarjeta 1 ============ -->
+      <article class="card card--product">
+        <div class="card__media">
+          <img
+            src="https://images.unsplash.com/photo-1519974719765-e6559eac2575?w=600&q=80"
+            alt="Cuenco de cerámica artesanal color terracota"
+            class="card__img">
+          <span class="card__stamp">Terra<br>01</span>
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">Cuenco Amasi</h2>
+          <p class="card__text">Gres esmaltado en terracota mate, 16 cm de diámetro. Apto para horno y microondas.</p>
+          <div class="card__footer">
+            <span class="card__price">S/ 89</span>
+            <button type="button" class="card__btn" data-toggle="modal" data-target="#modalAmasi">
+              Ver detalles
+            </button>
+          </div>
+        </div>
+      </article>
+ 
+      <!-- ============ Tarjeta 2 ============ -->
+      <article class="card card--product">
+        <div class="card__media">
+          <img
+            src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=600&q=80"
+            alt="Taza de cerámica artesanal con asa"
+            class="card__img">
+          <span class="card__stamp">Terra<br>02</span>
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">Taza Solek</h2>
+          <p class="card__text">Taza de 300 ml con esmalte reactivo; cada pieza tiene un veteado único.</p>
+          <div class="card__footer">
+            <span class="card__price">S/ 59</span>
+            <button type="button" class="card__btn" data-toggle="modal" data-target="#modalSolek">
+              Ver detalles
+            </button>
+          </div>
+        </div>
+      </article>
+ 
+      <!-- ============ Tarjeta 3 ============ -->
+      <article class="card card--product">
+        <div class="card__media">
+          <img
+            src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600&q=80"
+            alt="Maceta de cerámica artesanal para plantas"
+            class="card__img">
+          <span class="card__stamp">Terra<br>03</span>
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">Maceta Rune</h2>
+          <p class="card__text">Maceta con drenaje y plato integrado, 14 cm. Ideal para suculentas y cactus.</p>
+          <div class="card__footer">
+            <span class="card__price">S/ 75</span>
+            <button type="button" class="card__btn" data-toggle="modal" data-target="#modalRune">
+              Ver detalles
+            </button>
+          </div>
+        </div>
+      </article>
+ 
+    </div>
+  </section>
+ 
+  <!-- ============ Modales de detalle ============ -->
+ 
+  <div class="modal fade modal-producto" id="modalAmasi" tabindex="-1" role="dialog" aria-labelledby="modalAmasiLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalAmasiLabel">Cuenco Amasi</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <p>Torneado a mano en gres, con esmalte mate terracota resistente al uso diario. Su base ancha y borde
+            redondeado lo hacen ideal para ensaladas, pastas o como pieza decorativa. Cada cuenco es único: pequeñas
+            variaciones de tono forman parte de su carácter artesanal.</p>
+          <span class="modal-producto__precio">S/ 89</span>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+          <button type="button" class="btn btn-primary">Comprar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+ 
+  <div class="modal fade modal-producto" id="modalSolek" tabindex="-1" role="dialog" aria-labelledby="modalSolekLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalSolekLabel">Taza Solek</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <p>Capacidad de 300 ml, con asa ergonómica y esmalte reactivo que crea veteados distintos en cada
+            cocción. Apta para lavavajillas y microondas. Perfecta para café, té o infusiones.</p>
+          <span class="modal-producto__precio">S/ 59</span>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+          <button type="button" class="btn btn-primary">Comprar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+ 
+  <div class="modal fade modal-producto" id="modalRune" tabindex="-1" role="dialog" aria-labelledby="modalRuneLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalRuneLabel">Maceta Rune</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <p>Maceta de 14 cm de diámetro con orificio de drenaje y plato integrado del mismo material. Fabricada
+            en gres de alta densidad, resistente a la intemperie. Se entrega sin planta.</p>
+          <span class="modal-producto__precio">S/ 75</span>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+          <button type="button" class="btn btn-primary">Comprar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+ 
+  <!-- Scripts de Bootstrap (jQuery + Popper + Bootstrap JS) -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
